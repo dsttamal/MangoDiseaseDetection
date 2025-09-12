@@ -4,6 +4,7 @@ This is a web-based API for detecting mango diseases using deep learning. The ap
 - **Anthracnose** (Class 0)
 - **Mango scab** (Class 1) 
 - **Stem-End Rot** (Class 2)
+- **Healthy** (Class 3)
 
 ## 📋 Prerequisites
 
